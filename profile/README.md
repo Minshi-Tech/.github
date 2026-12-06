@@ -1,7 +1,5 @@
 <div align="center">
-  <img src="../assets/banner.png" alt="上海旻实智能科技股份有限公司" width="100%" />
-  <h1>上海旻实智能科技股份有限公司</h1>
-  <p><strong>Shanghai Minshi Intelligent Technology Co., Ltd.</strong></p>
+  <img src="../assets/logo-banner-ms.png" alt="上海旻实智能科技股份有限公司" width="60%" />
   <p>创新 · 敬业 · 精益 · 专注</p>
   <p>
     <a href="https://www.minshi-tech.com">官方网站</a> ·
