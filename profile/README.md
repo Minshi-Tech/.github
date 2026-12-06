@@ -1,12 +1,42 @@
-## Hi there 👋
+<div align="center">
+  <img src="../assets/banner.png" alt="上海旻实智能科技股份有限公司" width="100%" />
+  <h1>上海旻实智能科技股份有限公司</h1>
+  <p><strong>Shanghai Minshi Intelligent Technology Co., Ltd.</strong></p>
+  <p>创新 · 敬业 · 精益 · 专注</p>
+  <p>
+    <a href="https://www.minshi-tech.com">官方网站</a> ·
+    <a href="mailto:minshi@minshi-tech.com">商务邮箱</a>
+  </p>
+</div>
 
-<!--
+## 关于我们
 
-**Here are some ideas to get you started:**
+上海旻实智能科技股份有限公司是一家专注于**高端充装装备研发及自动化生产线实施**的高科技企业，位于上海市嘉定区，拥有 3000 平米现代化厂房。公司依托同济大学学科与人才优势，获评**上海市高新技术企业**、**上海市专精特新中小企业**、**上海市科技型中小企业**及**上海市创新型企业**，并通过 **ISO9001:2015** 质量管理体系认证，拥有授权专利及软件著作权 30 余项。
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+我们的解决方案广泛应用于**化工（制冷剂、灭火剂、氢氟酸）**、**特气（氦气、电子特气）**、**医药**与**日化气雾剂**等领域，与西门子、KUKA、ABB、埃夫特及同济大学保持深度战略合作。
+
+## 核心技术
+
+- **高速充装及质量精度控制**：自主研发组合阀与充装控制算法，单瓶制冷剂充装精度控制在 ±20g 以内（优于行业 ±50g 标准）。
+- **混流柔性充装技术**：高速定量泵结合多轴伺服定位，支持不同规格容器软件一键切换，免停机换型。
+- **多视觉智能控制与自动充装**：融合工业机器人与 3D/多视觉识别，实现阀嘴位姿自动定位与全自动无人化充装。
+- **数字孪生虚拟调试**：产线部署前在虚拟环境中验证机械干涉、PLC 程序与 HMI 逻辑，缩短现场交付周期。
+- **高可靠性防爆处理**：采用正压吹扫、隔爆分离与静电消除设计，满足甲类车间气体 `dIIBT4` 防爆等级要求。
+- **模型-数据双驱动运维**：实时采集压力、真空度、充装质量与拧紧力矩数据，支撑设备状态监控与工艺优化。
+
+## 主打产品与整线方案
+
+| 类别 | 代表型号 / 解决方案 | 核心指标与特性 |
+| :--- | :--- | :--- |
+| **制冷剂充装设备** | MS-SA01 充装站 / MS-SA3000 充装单元 | 充装压力高达 6.0MPa，单瓶精度 ±20g，兼容 10kg/13.6kg/22.7kg 小钢瓶 |
+| **自动化配套单元** | MS-KX500 卸帽拧帽 / MS-KX200 套标热缩 / MS-KN100 上罐机 | 机器人视觉引导、多角度在线质检、自动剔除不合格品 |
+| **气雾剂柔性设备** | MS-KN1000 气雾剂柔性充装设备 | 6~12 充装头可选，日产能最高 30,000 瓶，精度 ±2g 以内 |
+| **整线交钥匙工程** | 半自动/全自动制冷剂线、灭火剂线、气雾剂线、卡式炉气体线、氦气线 | 覆盖防爆/非防爆场景，支持智能 AGV 转运与全线数据看板 |
+
+## 联系我们
+
+- **公司地址**：上海市嘉定区杨林路 555 号 C 栋
+- **公司总机**：021-65053308
+- **业务咨询**：15601790990
+- **官方邮箱**：minshi@minshi-tech.com
+- **官方网站**：[www.minshi-tech.com](https://www.minshi-tech.com)
